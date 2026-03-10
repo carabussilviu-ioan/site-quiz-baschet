@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regulile baschetului</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Roboto', sans-serif;
+            background-image: url('imagini/reguli2.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        header {
+            background-color: rgba(204, 51, 0, 0.8);
+            padding: 20px 0;
+            text-align: center;
+            color: white;
+            animation: fadeIn 1s ease;
+            position: relative;
+            z-index: 1;
+        }
+
+        header h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        header nav ul {
+            list-style: none;
+            margin-top: 10px;
+            padding: 0;
+        }
+
+        header nav ul li {
+            display: inline;
+            margin-right: 10px;
+        }
+
+        header nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 1em;
+            padding: 8px 16px;
+            border-radius: 5px;
+            background-color: #cc3300;
+            transition: background-color 0.3s ease;
+        }
+
+        header nav ul li a:hover {
+            background-color: #b32d00;
+        }
+
+        .content-section {
+            padding: 40px;
+            border-radius: 10px;
+            margin: 20px auto;
+            text-align: justify;
+            overflow: hidden;
+            position: relative;
+            z-index: 1;
+            background-color: rgba(0, 0, 0, 0.7);
+            color: white;
+            margin-bottom: 100px;
+        }
+
+        .content-section h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+            color: #cc3300;
+            text-align: center;
+        }
+
+        .content-section p {
+            font-size: 1em;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .content-section .segment {
+            margin-bottom: 40px;
+        }
+
+        .content-section img {
+            float: right;
+            margin-left: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+            width: 300px;
+        }
+
+        .content-section .additional-image {
+            float: left;
+            margin-right: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+            width: 300px;
+        }
+
+        footer {
+            background-color: #cc3300;
+            padding: 10px;
+            text-align: center;
+            color: white;
+            animation: fadeIn 1s ease;
+            position: relative;
+            z-index: 1;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Regulile baschetului</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Acasă</a></li>
+            <li><a href="istoric.html">Istoric</a></li>
+            <li><a href="echipe.html">Echipe</a></li>
+            <li><a href="reguli.html">Reguli</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <div class="content-section">
+        <h2>Reguli de bază</h2>
+        <ol>
+            <li>Fiecare echipă încearcă să înscrie puncte aruncând mingea în coșul adversarului.</li>
+            <li>Un gol reușit din afara semicercului valorează trei puncte, iar un gol reușit din interiorul semicercului valorează două puncte.</li>
+            <li>Jucătorii nu au voie să deplaseze mingea fără dribling, adică să sară cu mingea în mână fără să o dea la alți jucători sau să o arunce la coș.</li>
+            <li>Este considerată o infracțiune de către jucătorii de pe echipa apărătoare să atingă mingea în timpul unei aruncări, dacă mingea este în traiectoria sa de către un jucător al echipei adverse.</li>
+            <li>În cazul unui fault, jucătorul care a fost lovit în timp ce arunca primește un număr de aruncări libere în funcție de locul unde a fost atacat și de numărul de faulturi echipele au acumulat în acel moment.</li>
+            <li>Jocul este împărțit în patru perioade de câte 10 minute fiecare la nivel profesionist, dar pot fi ajustate în funcție de nivelul de competiție.</li>
+        </ol>
+    </div>
+
+    <div class="content-section">
+        <h2>Detalii suplimentare</h2>
+        <p>Pe lângă regulile de bază, există și reguli și aspecte specifice care trebuie cunoscute în jocul de baschet:</p>
+        <ul>
+            <li><strong>Faulturi:</strong> Jucătorii pot fi sancționați cu faulturi pentru diverse acțiuni necorespunzătoare, cum ar fi împingerea, agresarea sau blocarea adversarului.</li>
+            <li><strong>Out of Bounds:</strong> Dacă mingea iese în afara terenului de joc, echipa adversă primește posesia mingii.</li>
+            <li><strong>Jump Ball:</strong> O metodă de a începe jocul, în care arbitrul aruncă mingea în aer și doi jucători opuși încearcă să o recupereze.</li>
+            <li><strong>Timeouts:</strong> Echipele au dreptul la un număr limitat de timeout-uri pentru a opri jocul și a discuta strategia.</li>
+            <li><strong>Free Throws:</strong> Aruncările libere sunt acordate jucătorului care a fost faultat și are o șansă de a marca puncte nemarcată de apărare.</li>
+            <li><strong>Violări:</strong> Violările sunt acțiuni ilegale care rezultă într-o schimbare de posesie a mingii.</li>
+            <li><strong>Personal Fouls:</strong> După acumularea unui număr specific de faulturi individuale, un jucător poate fi eliminat din joc.</li>
+            <li><strong>Technical Fouls:</strong> Faulturile tehnice sunt acordate pentru comportament nesportiv și pot duce la aruncări libere pentru echipa adversă și posesia suplimentară a mingii.</li>
+        </ul>
+    </div>
+</main>
+
+<footer>
+    <p>  Carabus Silviu-Ioan </p>
+</footer>
+
+</body>
+</html>

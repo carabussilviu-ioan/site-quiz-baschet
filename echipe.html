@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Echipe de baschet</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Roboto', sans-serif;
+            background-image: url('imagini/stadion1.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        header {
+            background-color: rgba(204, 51, 0, 0.8);
+            padding: 20px 0;
+            text-align: center;
+            color: white;
+            animation: fadeIn 1s ease;
+            position: relative;
+            z-index: 1;
+        }
+
+        header h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        header nav ul {
+            list-style: none;
+            margin-top: 10px;
+            padding: 0;
+        }
+
+        header nav ul li {
+            display: inline;
+            margin-right: 10px;
+        }
+
+        header nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 1em;
+            padding: 8px 16px;
+            border-radius: 5px;
+            background-color: #cc3300;
+            transition: background-color 0.3s ease;
+        }
+
+        header nav ul li a:hover {
+            background-color: #b32d00;
+        }
+
+        main {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .team-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+
+        .team-section img {
+            width: 200px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+            margin-right: 20px;
+        }
+
+        .team-section div {
+            flex: 1;
+            text-align: justify;
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 20px;
+            border-radius: 5px;
+        }
+
+        .team-section h3 {
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+
+        .team-section p {
+            font-size: 1em;
+            line-height: 1.6;
+        }
+
+        .team-section:nth-child(even) .team-section img {
+            order: 2;
+            margin-left: 20px;
+            margin-right: 0;
+        }
+
+        footer {
+            background-color: #cc3300;
+            padding: 10px;
+            text-align: center;
+            color: white;
+            animation: fadeIn 1s ease;
+            position: relative;
+            z-index: 1;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .copyright-section {
+            background-color: rgba(204, 51, 0, 0.8);
+            color: white;
+            padding: 5px 0;
+            text-align: center;
+            font-size: 0.8em;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+            z-index: 2;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Echipe de baschet</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Acasă</a></li>
+            <li><a href="istoric.html">Istoric</a></li>
+            <li><a href="echipe.html">Echipe</a></li>
+            <li><a href="reguli.html">Reguli</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <div class="team-section">
+        <img src="imagini/lakers.jpg" alt="Los Angeles Lakers">
+        <div>
+            <h3>Los Angeles Lakers</h3>
+            <p>Echipa de baschet Los Angeles Lakers este una dintre cele mai de succes echipe din istoria NBA. Fondată în 1947, Lakers au câștigat peste 20 de titluri de campioană în NBA.</p>
+        </div>
+    </div>
+
+    <div class="team-section">
+        <div>
+            <h3>Boston Celtics</h3>
+            <p>Boston Celtics este una dintre cele mai de tradiție echipe din NBA, fiind fondată în 1946. Celtics au câștigat de mai multe ori campionatul NBA și au avut jucători legendari precum Bill Russell și Larry Bird.</p>
+        </div>
+        <img src="imagini/celtics.jpg" alt="Boston Celtics">
+    </div>
+
+    <div class="team-section">
+        <img src="imagini/golden.jpg" alt="Golden State Warriors">
+        <div>
+            <h3>Golden State Warriors</h3>
+            <p>Golden State Warriors este o echipă de baschet din Oakland, California. Echipa a câștigat mai multe titluri de campioană în NBA și este cunoscută pentru jocul spectaculos și atacul puternic.</p>
+        </div>
+    </div>
+
+    <div class="team-section">
+        <div>
+            <h3>Chicago Bulls</h3>
+            <p>Chicago Bulls este o echipă de baschet din Chicago, Illinois. Bulls au dominat NBA în anii '90, avându-l pe Michael Jordan în echipă și câștigând multiple campionate.</p>
+        </div>
+        <img src="imagini/bulls.jpg" alt="Chicago Bulls">
+    </div>
+
+    <div class="team-section">
+        <img src="imagini/heat.jpg" alt="Miami Heat">
+        <div>
+            <h3>Miami Heat</h3>
+            <p>Miami Heat este o echipă de baschet din Miami, Florida. Echipa a cunoscut succesul în NBA, câștigând mai multe titluri de conferință și un campionat NBA în 2006.</p>
+        </div>
+    </div>
+
+    <p>Acestea sunt doar câteva dintre cele mai renumite echipe de baschet din lume.</p>
+</main>
+
+<footer>
+    <p>  Carabus Silviu-Ioan </p>
+</footer>
+
+</body>
+</html>

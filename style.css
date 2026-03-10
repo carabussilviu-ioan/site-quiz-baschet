@@ -1,0 +1,75 @@
+/* Resetare stiluri implicite */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Stilizare generală */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+header {
+    background-color: #1e90ff; /* Albastru - culoarea potrivita pentru tema baschetului */
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: #fff; /* Text alb pentru contrast */
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+main {
+    padding: 20px;
+}
+
+main h2 {
+    font-size: 2em;
+    margin-bottom: 10px;
+    color: #1e90ff; /* Albastru - culoarea potrivita pentru tema baschetului */
+}
+
+main p {
+    margin-bottom: 15px;
+}
+
+footer {
+    background-color: #1e90ff; /* Albastru - culoarea potrivita pentru tema baschetului */
+    padding: 10px;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+footer p {
+    color: #fff;
+}
+
+/* Stilizare pentru imaginile din interiorul paginii */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 5px; /* Adăugăm un aspect rotunjit imaginilor */
+}

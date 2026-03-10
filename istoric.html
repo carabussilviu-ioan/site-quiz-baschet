@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Istoricul baschetului</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Roboto', sans-serif;
+            background-image: url('imagini/baschet2.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        header {
+            background-color: rgba(204, 51, 0, 0.8);
+            padding: 20px 0;
+            text-align: center;
+            color: white;
+            animation: fadeIn 1s ease;
+            position: relative;
+            z-index: 1;
+        }
+
+        header h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        header nav ul {
+            list-style: none;
+            margin-top: 10px;
+            padding: 0;
+        }
+
+        header nav ul li {
+            display: inline;
+            margin-right: 10px;
+        }
+
+        header nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 1em;
+            padding: 8px 16px;
+            border-radius: 5px;
+            background-color: #cc3300;
+            transition: background-color 0.3s ease;
+        }
+
+        header nav ul li a:hover {
+            background-color: #b32d00;
+        }
+
+        .history-section {
+            padding: 40px;
+            border-radius: 10px;
+            margin: 20px auto;
+            text-align: justify;
+            overflow: hidden;
+            position: relative;
+            z-index: 1;
+            background-color: rgba(0, 0, 0, 0.7);
+            color: white;
+            margin-bottom: 100px;
+        }
+
+        .history-section h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+            color: #cc3300;
+            text-align: center;
+        }
+
+        .history-section p {
+            font-size: 1em;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .history-section .segment {
+            margin-bottom: 40px;
+        }
+
+        .history-section img {
+            float: right;
+            margin-left: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+            width: 300px;
+        }
+
+        .history-section .additional-image {
+            float: left;
+            margin-right: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+            width: 300px;
+        }
+
+        footer {
+            background-color: #cc3300;
+            padding: 10px;
+            text-align: center;
+            color: white;
+            animation: fadeIn 1s ease;
+            position: relative;
+            z-index: 1;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Istoricul baschetului</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Acasă</a></li>
+            <li><a href="istoric.html">Istoric</a></li>
+            <li><a href="echipe.html">Echipe</a></li>
+            <li><a href="reguli.html">Reguli</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <div class="history-section">
+        <div class="segment">
+            <h2>Originea baschetului</h2>
+            <p>Baschetul a fost inventat în 1891 de către profesorul canadian de educație fizică, James Naismith, în Massachusetts, Statele Unite ale Americii. Inițial, Naismith a creat baschetul ca o alternativă de interior la fotbalul american, care era prea brutal pentru a fi jucat în sălile de sport ale școlii sale.</p>
+        </div>
+        <div class="segment">
+            <h2>Biografia lui James Naismith</h2>
+            <img src="imagini/baschet3.jpg" alt="James Naismith" class="additional-image">
+            <p>James Naismith s-a născut pe 6 noiembrie 1861, în Almonte, Ontario, Canada. El a fost un educator și antrenor canadian-american, cel mai bine cunoscut pentru inventarea baschetului. Naismith a fost un adept al promovării educației fizice și a fost unul dintre cei care au ajutat la stabilirea fundațiilor pentru acest domeniu. A fost unul dintre fondatorii Asociației Naționale de Educație Fizică a Statelor Unite (NAPHER).</p>
+        </div>
+        <div class="segment">
+            <h2>Importanța baschetului</h2>
+            <img src="imagini/baschet4.jpg" alt="Importanța baschetului" class="additional-image">
+            <p>Baschetul a devenit unul dintre cele mai populare și apreciate sporturi din întreaga lume. Prin intermediul acestui sport, oamenii își dezvoltă nu doar abilități fizice, ci și spiritul de echipă, disciplina, și concentrarea. Baschetul este o sursă de divertisment și o modalitate excelentă de a promova un stil de viață sănătos și activ.</p>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <p>  Carabus Silviu-Ioan </p>
+</footer>
+
+</body>
+</html>
